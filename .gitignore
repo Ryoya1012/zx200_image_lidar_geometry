@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ROS2 / colcon
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary / backup
+*.bak
+*~
+*.tmp
+
+# Analysis outputs
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# ROS bag data
+*.db3
+*.mcap
+metadata.yaml

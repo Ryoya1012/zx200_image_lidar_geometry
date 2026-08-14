@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>zx200_image_lidar_geometry</name>
+  <version>0.0.0</version>
+  <description>Camera-LiDAR geometry processing package for ZX200.
+  Estimates global 3D coordinates and real-world dimensions from image pixels
+  using camera images, LiDAR point clouds, vehicle pose, and TF.</description>
+  <maintainer email="satoryoya1012711@gmail.com">Ryoya SATO</maintainer>
+  <license>BSD-2-clause</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2_msgs</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
